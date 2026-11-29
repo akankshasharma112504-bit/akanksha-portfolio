@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Akanksha Sharma | Digital Portfolio</title>
+<style>
+:root{--bg:#faf8f5;--card:#fff;--ink:#1c2321;--mute:#5b6660;--acc:#0f766e;--acc2:#e8f3f1;--line:#e3ded6;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#111716;--card:#1a2220;--ink:#eef2f0;--mute:#a3b0aa;--acc:#5eead4;--acc2:#16312e;--line:#2b3834;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#111716;--card:#1a2220;--ink:#eef2f0;--mute:#a3b0aa;--acc:#5eead4;--acc2:#16312e;--line:#2b3834;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;line-height:1.65}
+a{color:var(--acc)}
+nav{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);z-index:5;overflow-x:auto;white-space:nowrap;padding:12px 16px}
+nav a{margin-right:18px;text-decoration:none;color:var(--mute);font-size:.9rem;font-weight:600}
+nav a:hover{color:var(--acc)}
+.wrap{max-width:900px;margin:0 auto;padding:0 20px}
+header{padding:56px 0 40px}
+.tag{display:inline-block;background:var(--acc2);color:var(--acc);padding:4px 12px;border-radius:99px;font-size:.8rem;font-weight:700;letter-spacing:.04em}
+h1{font-size:clamp(2.2rem,7vw,3.4rem);margin:14px 0 6px;line-height:1.1}
+.sub{color:var(--mute);font-size:1.1rem;margin:0 0 20px}
+section{padding:36px 0;border-top:1px solid var(--line)}
+h2{font-size:1.5rem;margin:0 0 6px}
+.lead{color:var(--mute);margin:0 0 20px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.card h3{margin:0 0 6px;font-size:1.05rem}
+.card p{margin:0 0 10px;color:var(--mute);font-size:.95rem}
+.chip{display:inline-block;background:var(--acc2);color:var(--acc);border-radius:8px;padding:3px 10px;font-size:.8rem;margin:0 6px 6px 0;font-weight:600}
+.btn{display:inline-block;padding:10px 18px;border-radius:10px;background:var(--acc);color:var(--bg);text-decoration:none;font-weight:700;margin:0 8px 8px 0}
+.btn.o{background:transparent;color:var(--acc);border:1.5px solid var(--acc)}
+.edu{display:grid;gap:12px}
+.edu div{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:1px dashed var(--line);padding-bottom:10px}
+.note{border:1.5px dashed var(--line);border-radius:14px;padding:20px;color:var(--mute)}
+footer{padding:30px 0 50px;color:var(--mute);font-size:.9rem;border-top:1px solid var(--line)}
+
+.hero{display:flex;gap:32px;align-items:center;flex-wrap:wrap}
+#avatar{width:170px;height:170px;border-radius:50%;overflow:hidden;border:4px solid var(--acc);flex:none}
+#avatar img,#avatar svg{width:100%;height:100%;object-fit:cover;display:block}
+.typed{font-size:1.05rem;margin:0 0 20px;font-weight:600}.cur{color:var(--acc);animation:bl 1s infinite}@keyframes bl{50%{opacity:0}}
+#bar{position:fixed;top:0;left:0;height:3px;width:0;background:var(--acc);z-index:9}
+#theme{float:right;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;cursor:pointer;padding:2px 10px}
+nav a.on{color:var(--acc);border-bottom:2px solid var(--acc)}
+.rv{opacity:0;transform:translateY(24px);transition:.6s}.rv.in{opacity:1;transform:none}
+.card{transition:transform .2s,box-shadow .2s}.card:hover{transform:translateY(-4px);box-shadow:0 8px 24px rgba(0,0,0,.12)}
+.ill{background:var(--acc2);border-radius:10px;margin:-6px 0 14px;overflow:hidden}.ill svg{display:block;width:100%;height:auto;color:var(--acc)}
+#filters{margin:0 0 18px}
+.f{border:1.5px solid var(--acc);background:transparent;color:var(--acc);padding:6px 16px;border-radius:99px;font-weight:700;cursor:pointer;margin:0 8px 8px 0}.f.on{background:var(--acc);color:var(--bg)}
+.more{background:none;border:0;color:var(--acc);font-weight:700;cursor:pointer;padding:0;margin:4px 0 8px;display:block}
+.det{display:none;font-size:.92rem;color:var(--mute);background:var(--acc2);border-radius:10px;padding:12px;margin:0 0 10px}.det.show{display:block}
+.medal{width:34px;height:34px;color:var(--acc);margin-bottom:8px}
+.form{display:grid;gap:10px;margin-top:14px}
+.form input,.form textarea{font:inherit;padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.form textarea{min-height:90px}
+</style>
+</head>
+<body>
+<div id="bar"></div><nav>
+<a href="#about">About</a><a href="#projects">Projects</a><a href="#certs">Certifications</a><a href="#industry">Industry &amp; Competition</a><a href="#leadership">Research &amp; Leadership</a><a href="#profiles">Profiles</a><a href="#contact">Contact</a><button id="theme" aria-label="Switch light or dark theme">◐</button>
+</nav>
+<div class="wrap">
+<header id="about" class="hero"><div>
+<span class="tag">DIGITAL PORTFOLIO</span>
+<h1>Akanksha Sharma</h1>
+<p class="sub">B.Com (Honors) Graduate · MBA (Fintech &amp; AI) Student, Lovely Professional University</p>
+<p class="typed">I am a <span id="typed"></span><span class="cur">|</span></p><a class="btn" href="#projects">See my projects</a><a class="btn o" href="#contact">Contact me</a>
+</div></header>
+
+<section>
+<h2>Career Aspiration</h2>
+<p class="lead">Where I want to go and why.</p>
+<div class="card">
+<p style="color:var(--ink)">My goal is to become a <strong>financial analyst</strong>. I want to read financial statements, study companies and markets, and help people make clear, well-informed money decisions.</p>
+<p style="color:var(--ink)">I studied commerce for my bachelor’s degree and I am now doing an MBA in Fintech and AI. This mix lets me connect finance knowledge with modern tools such as Excel, Power BI, Tableau and AI. I enjoy learning by doing, so I build projects, take certifications and join competitions.</p>
+<p style="margin:0;color:var(--ink)">I am diligent, adaptable and careful with detail. I am also working every day to improve how I communicate my ideas.</p>
+</div>
+</section>
+
+<section>
+<h2>Education</h2>
+<p class="lead">My academic journey so far.</p>
+<div class="card edu">
+<div><span><strong>MBA, Fintech and AI</strong><br>Lovely Professional University (Mittal School of Business)</span><span>Pursuing</span></div>
+<div><span><strong>Bachelor of Commerce (Honors)</strong><br>I. K. Gujral Punjab Technical University</span><span>2023 – 2026 · 89.3%</span></div>
+<div><span><strong>Senior Secondary</strong><br>Partap Public School</span><span>2022 – 2023 · 95.6%</span></div>
+<div><span><strong>Secondary</strong><br>Partap Public School</span><span>2020 – 2021 · 94.6%</span></div>
+</div>
+</section>
+
+<section id="projects">
+<h2>Academic &amp; Technical Projects</h2>
+<p class="lead">Four projects that show my finance, analysis and technology skills. Tap a filter or “More” to explore.</p><div id="filters"><button class="f on" data-c="all">All</button><button class="f" data-c="fintech">Fintech</button><button class="f" data-c="finance">Finance</button><button class="f" data-c="ops">Operations</button></div>
+<div class="grid">
+<div class="card proj" data-cat="fintech" data-ill="ledger"><h3>1. Ledger Pilot – Fintech Application</h3>
+<p>A fintech application I built to practise combining finance ideas with code. The full code is public on GitHub.</p>
+<span class="chip">Fintech</span><span class="chip">Coding</span><br>
+<a href="https://github.com/akankshasharma112504-bit/Ledger-Pilot-ACCM">GitHub code</a> · <a href="https://lnkd.in/p/dYMPUF5E">LinkedIn post</a></div>
+<div class="card proj" data-cat="ops" data-ill="ganga"><h3>2. Live Project – Shree Ganga Enterprises</h3>
+<p>A study of the operations management of Shree Ganga Enterprises in Himachal Pradesh. I looked at how a real business runs its day-to-day work.</p>
+<span class="chip">Operations</span><span class="chip">Field study</span></div>
+<div class="card proj" data-cat="finance" data-ill="nestle"><h3>3. Nestlé India – Sources of Finance</h3>
+<p>A financial study of the ways Nestlé India Limited raises money, such as equity, debt and retained earnings.</p>
+<span class="chip">Corporate finance</span><span class="chip">Analysis</span></div>
+<div class="card proj" data-cat="fintech" data-ill="groww"><h3>4. Groww – Financial &amp; Regulatory Analysis</h3>
+<p>An analysis of Groww’s finances and the rules it must follow as an investment platform in India.</p>
+<span class="chip">Fintech</span><span class="chip">Regulation</span><br>
+<a href="https://lnkd.in/p/dzJxghgT">LinkedIn post</a></div>
+</div>
+</section>
+
+<section id="certs">
+<h2>Certifications &amp; Skill Development</h2>
+<p class="lead">Learning beyond the classroom.</p>
+<div class="grid">
+<div class="card"><h3>Ernst &amp; Young Associates LLP</h3><p>AI Courses</p></div>
+<div class="card"><h3>NISM (SEBI)</h3><p>Investor Awareness Test Certification</p></div>
+<div class="card"><h3>BE10X</h3><p>AI Workshop Certification</p></div>
+<div class="card"><h3>Skill Development</h3><p>Certification for Excel, Power BI and Tableau</p></div>
+</div>
+<h3 style="margin-top:24px">Skills</h3>
+<span class="chip">MS Excel</span><span class="chip">MS Word</span><span class="chip">MS PowerPoint</span><span class="chip">Power BI</span><span class="chip">Tableau</span><span class="chip">Communication</span>
+</section>
+
+<section id="industry">
+<h2>Industry, Competition &amp; Hackathon Evidence</h2>
+<p class="lead">Real-world exposure.</p>
+<div class="grid">
+<div class="card"><h3>Live Industry Project</h3><p>Operations study of Shree Ganga Enterprises, Himachal Pradesh, done with a real business.</p></div>
+<div class="card"><h3>BSmart Case Study Competition</h3><p>Working on a case study for Naturals Salon’s bridal beauty platform: a 12-slide presentation and a 3-minute video pitch (2026).</p></div>
+</div>
+
+</section>
+
+<section id="leadership">
+<h2>Research, Innovation &amp; Leadership</h2>
+<p class="lead">Ideas, initiative and teamwork.</p>
+<div class="grid">
+<div class="card"><h3>Innovation</h3><p>Built the Ledger Pilot fintech application and analysed a fintech company (Groww) to understand how technology changes finance.</p></div>
+<div class="card"><h3>Research</h3><p>Completed company studies on Nestlé India and Shree Ganga Enterprises using real financial and operational information.</p></div>
+</div>
+
+</section>
+
+<section id="profiles">
+<h2>Technical &amp; Professional Profiles</h2>
+<p class="lead">All my work in one place.</p>
+<div class="card">
+<p><strong>LinkedIn:</strong> my professional profile and project posts.<br><strong>Tools:</strong> Excel for analysis, Power BI and Tableau for dashboards, AI for faster research.</p>
+<a class="btn" href="https://www.linkedin.com/in/akanksha-sharma-249291391">LinkedIn profile</a>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<p class="lead">Let’s connect for internships, projects or opportunities in finance.</p>
+<div class="card">
+<p style="color:var(--ink);margin:0">Email: <a href="mailto:akankshasharma112504@gmail.com">akankshasharma112504@gmail.com</a><br>Phone: 75288-02296<br>Location: Punjab, India</p>
+<div class="form"><input id="fn" placeholder="Your name"><textarea id="fm" placeholder="Write a short message"></textarea><div><button class="btn" id="send">Send by email</button><button class="btn o" id="copy">Copy email</button></div></div>
+</div>
+</section>
+<footer>© 2026 Akanksha Sharma · Portfolio built for the MBA Fintech &amp; AI programme, LPU</footer>
+</div>
+<script>
+var Q=function(s){return document.querySelector(s)},QA=function(s){return Array.prototype.slice.call(document.querySelectorAll(s))};
+var S={
+ledger:'<rect x="40" y="55" width="30" height="40" fill="currentColor" opacity=".35"/><rect x="85" y="35" width="30" height="60" fill="currentColor" opacity=".55"/><rect x="130" y="20" width="30" height="75" fill="currentColor"/><rect x="195" y="25" width="70" height="55" rx="8" fill="none" stroke="currentColor" stroke-width="3"/><path d="M207 42h46M207 54h46M207 66h30" stroke="currentColor" stroke-width="3"/>',
+ganga:'<rect x="60" y="50" width="130" height="45" fill="currentColor" opacity=".45"/><rect x="75" y="25" width="16" height="25" fill="currentColor"/><rect x="110" y="32" width="16" height="18" fill="currentColor"/><circle cx="235" cy="58" r="22" fill="none" stroke="currentColor" stroke-width="8" stroke-dasharray="8 6"/><circle cx="235" cy="58" r="8" fill="currentColor"/>',
+nestle:'<circle cx="110" cy="55" r="34" fill="none" stroke="currentColor" stroke-width="22" opacity=".35"/><circle cx="110" cy="55" r="34" fill="none" stroke="currentColor" stroke-width="22" stroke-dasharray="90 214" transform="rotate(-90 110 55)"/><path d="M185 40h80M185 58h60M185 76h70" stroke="currentColor" stroke-width="6" stroke-linecap="round"/>',
+groww:'<polyline points="30,90 80,70 125,78 175,40 230,28" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="230" cy="28" r="7" fill="currentColor"/><path d="M262 40l22 8v16c0 14-10 22-22 26-12-4-22-12-22-26V48z" fill="currentColor" opacity=".4"/>'};
+var D={
+ledger:'<b>Skills used:</b> coding, Git and GitHub, tracking money records.<br><b>Why it matters:</b> it shows I can build fintech tools, not only study them.',
+ganga:'<b>Skills used:</b> field observation, process study, report writing.<br><b>Why it matters:</b> it shows I can work with a real business and real data.',
+nestle:'<b>Skills used:</b> reading annual reports, comparing debt and equity.<br><b>Why it matters:</b> it builds the base for financial analyst work.',
+groww:'<b>Skills used:</b> studying a fintech business model, SEBI rules and compliance.<br><b>Why it matters:</b> it links finance, technology and regulation.'};
+QA('.proj').forEach(function(c){var k=c.dataset.ill;
+var i=document.createElement('div');i.className='ill';i.innerHTML='<svg viewBox="0 0 300 110">'+S[k]+'</svg>';c.insertBefore(i,c.firstChild);
+var b=document.createElement('button');b.className='more';b.textContent='More ▾';var d=document.createElement('div');d.className='det';d.innerHTML=D[k];
+b.onclick=function(){d.classList.toggle('show');b.textContent=d.classList.contains('show')?'Less ▴':'More ▾'};
+c.appendChild(b);c.appendChild(d);});
+QA('.f').forEach(function(f){f.onclick=function(){QA('.f').forEach(function(x){x.classList.remove('on')});f.classList.add('on');
+QA('.proj').forEach(function(c){c.style.display=(f.dataset.c==='all'||c.dataset.cat===f.dataset.c)?'':'none'})}});
+QA('#certs .grid .card').forEach(function(c){c.insertAdjacentHTML('afterbegin','<svg class="medal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="9" r="6"/><path d="M8 14l-2 8 6-3 6 3-2-8"/></svg>')});
+var W=['future financial analyst','fintech and AI learner','Excel, Power BI and Tableau user','lifelong learner'],wi=0,ci=0,del=false,T=Q('#typed');
+(function tick(){var w=W[wi];ci+=del?-1:1;T.textContent=w.slice(0,ci);var t=del?40:90;
+if(!del&&ci===w.length){del=true;t=1400}else if(del&&ci===0){del=false;wi=(wi+1)%W.length;t=300}setTimeout(tick,t)})();
+var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting)x.target.classList.add('in')})},{threshold:.1});
+QA('section').forEach(function(s){s.classList.add('rv');io.observe(s)});
+var links=QA('nav a');
+window.addEventListener('scroll',function(){var h=document.documentElement;Q('#bar').style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';
+var cur='about';QA('section,header').forEach(function(s){if(s.id&&s.getBoundingClientRect().top<120)cur=s.id});
+links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+cur)})});
+Q('#theme').onclick=function(){var r=document.documentElement,d=r.getAttribute('data-theme')==='dark'||(!r.getAttribute('data-theme')&&matchMedia('(prefers-color-scheme:dark)').matches);r.setAttribute('data-theme',d?'light':'dark')};
+var E='akankshasharma112504@gmail.com';
+Q('#send').onclick=function(){location.href='mailto:'+E+'?subject='+encodeURIComponent('Portfolio message from '+Q('#fn').value)+'&body='+encodeURIComponent(Q('#fm').value)};
+Q('#copy').onclick=function(){var b=this;try{navigator.clipboard.writeText(E).then(function(){b.textContent='Copied ✓'})}catch(e){b.textContent=E}};
+</script></body>
+</html>
